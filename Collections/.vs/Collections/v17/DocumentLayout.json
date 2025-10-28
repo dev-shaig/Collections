@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\C#\\Collections\\Collections\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E21F13F0-A90E-43B8-B26D-5EC3E72D9F1A}|Collections\\Collections.csproj|c:\\users\\user\\desktop\\c#\\collections\\collections\\collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21F13F0-A90E-43B8-B26D-5EC3E72D9F1A}|Collections\\Collections.csproj|solutionrelative:collections\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21F13F0-A90E-43B8-B26D-5EC3E72D9F1A}|Collections\\Collections.csproj|c:\\users\\user\\desktop\\c#\\collections\\collections\\collections\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21F13F0-A90E-43B8-B26D-5EC3E72D9F1A}|Collections\\Collections.csproj|solutionrelative:collections\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E21F13F0-A90E-43B8-B26D-5EC3E72D9F1A}|Collections\\Collections.csproj|c:\\users\\user\\desktop\\c#\\collections\\collections\\collections\\models\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E21F13F0-A90E-43B8-B26D-5EC3E72D9F1A}|Collections\\Collections.csproj|solutionrelative:collections\\models\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Collections\\Collections\\Collections\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "Collections\\Models\\Person.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Collections\\Collections\\Collections\\Models\\Person.cs",
+              "RelativeToolTip": "Collections\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T13:27:40.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Collections\\Collections\\Collections\\Models\\Helper.cs",
+              "RelativeDocumentMoniker": "Collections\\Models\\Helper.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Collections\\Collections\\Collections\\Models\\Helper.cs",
+              "RelativeToolTip": "Collections\\Models\\Helper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:53:36.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Collections\\Collections\\Collections\\Program.cs",
+              "RelativeDocumentMoniker": "Collections\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Collections\\Collections\\Collections\\Program.cs",
+              "RelativeToolTip": "Collections\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T12:51:16.69Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
